@@ -1,5 +1,4 @@
-# Setting up the Environment on Stockport Council Windows Lenovo Thinkpad Laptops
-
+# Setting up the Development Environment on Windows 10
 ---
 
 ## Setting Up Proxy
