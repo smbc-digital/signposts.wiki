@@ -1,3 +1,8 @@
+### Notes
+
+Some of the details e.g. proxy URL and Docker version only applies to Lenovo Thinkpads running on Stockport MBC network
+for other computers and networks these will be different
+
 ## Setting Up Proxy
 
 In environment variables set http_proxy to  `http://172.16.0.126:8080` and https_proxy to `http://172.16.0.126:8080` 
