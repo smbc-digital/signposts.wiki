@@ -1,6 +1,6 @@
 ## Setting Up Proxy
 
-In environmets variable set http_proxy to  `http://172.16.0.126:8080` and https_proxy to `http://172.16.0.126:8080` 
+In environment variables set http_proxy to  `http://172.16.0.126:8080` and https_proxy to `http://172.16.0.126:8080` 
 
 ---
 
@@ -26,15 +26,15 @@ In environmets variable set http_proxy to  `http://172.16.0.126:8080` and https_
 
 ## Installing IntelliJ and Cursive
 
-1. Go to [The Jet Brains Website (https://www.jetbrains.com/idea/download/#section=windows)] and download the Community Edition.
-2. Got to the [Cursive Website  (https://cursive-ide.com/)] get a Non-Commercial License and download the Plugin
-3. Open Settings and install
+1. Go to [The Jet Brains Website] (https://www.jetbrains.com/idea/download/#section=windows) and download the Community Edition.
+2. Got to the [Cursive Website] (https://cursive-ide.com/)get a Non-Commercial License and download the Plugin
+3. Open Settings and install the plugin
 
 ---
 
 #Cloning Signposts
 
-1. Go to [the git hub page (https://github.com/smbc-digital/signposts) https://github.com/smbc-digital/signposts] copy the ssh url [(git@github.com:smbc-digital/signposts.git)git@github.com:smbc-digital/signposts.git] and clone in your git client. e.g
+1. Go to the git hub page [https://github.com/smbc-digital/signposts] (https://github.com/smbc-digital/signposts) copy the ssh url (git@github.com:smbc-digital/signposts.git)[git@github.com:smbc-digital/signposts.git] and clone in your git client. e.g
 `git clone git@github.com:smbc-digital/signposts.git` 
 
 ----
@@ -43,8 +43,8 @@ In environmets variable set http_proxy to  `http://172.16.0.126:8080` and https_
 
 This is required to log search history for audting and debug purpose and retrieve recent searches for the welcome page.
 
-1. Go to [Sqlite Web Page (https://www.sqlite.org/index.html)] and download the windows 64 bit edition
-2. Go to [DB Browser for SQLite(https://sqlitebrowser.org/)] and download the windows 64 bit edition
+1. Go to [Sqlite Web Page ] (https://www.sqlite.org/index.html)and download the windows 64 bit edition
+2. Go to [DB Browser for SQLite] (https://sqlitebrowser.org/) and download the windows 64 bit edition
 3. Open the database browser and create a database visualis.db an run the following script: 
   `CREATE TABLE QueryLog( QueryID INTEGER PRIMARY KEY autoincrement, User text, Query text, Timestamp DATETIME DEFAULT CURRENT_TIMESTAMP )`
 4. Save database and copy to `db\visualise.db` in the Visualise folder
