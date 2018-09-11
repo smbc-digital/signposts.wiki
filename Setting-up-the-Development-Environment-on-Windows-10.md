@@ -10,7 +10,7 @@ In environment variables set http_proxy to  `http://172.16.0.126:8080` and https
 2. Save and exit
 3. Boot into windows
 5. Open Web Browser
-6. Got to [Docker Website] (https://docs.docker.com/docker-for-windows/release-notes/#stable-releases-of-2017)
+6. Got to [Docker Website](https://docs.docker.com/docker-for-windows/release-notes/#stable-releases-of-2017)
 7. Download **Docker Community Edition 17.09.0-ce-win33 2017-10-06**
 8. Install
 9. Open settings and set https and http proxy to `http://172.16.0.126:8080` setting bypass to `.stockport.gov.uk,.sock,localhost,127.0.0.1,::1,192.168.59.103`
