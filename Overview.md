@@ -10,6 +10,16 @@ Ingest loads the data into [ElasticSearch](https://www.elasticsearch.com). There
 
 This is essentially a HTTP/Rest interface to the Lucene indexing engine. The data is indexed in this application and is searchable. Authentication is supplied by Active Directory and can fine tuned to only allow access to certain indexes by AD Group
 
+The fields that a searchable are:
+
+-Name
+-Address
+-Postcode
+-Date of Birth
+-Event Source
+-Event type
+-All above fields
+
 ## Visualise Back End.
 
 This is the proxy/ circuit breaker for the application. It takes Http/Rest  requests from the front end and translates them to Http/Rest Get requests for the Elastic search engine. It then takes the results and passes them to the front end. It also keeps logs of searches in a Sqlite database. This retrieves the last 10 user searches. It also handles authentication.
