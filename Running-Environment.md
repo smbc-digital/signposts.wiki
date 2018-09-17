@@ -15,7 +15,21 @@ Type
 
 `localhost:3449 `
 
-in you web browser and the application should appear. In the login screen type 'elastic' as your username and type 'changeme' as the password
+![Visualise Login Screen](https://github.com/smbc-digital/signposts/blob/master/docs/signposts-login.png?raw=true)
+
+in you web browser and the application should appear. 
+
+In the login screen type 'elastic' as your username and type 'changeme' as the password
+
+You will see the welcome screen below
+
+### Welcome Page 
+![Visualise Welcome Screen](https://github.com/smbc-digital/signposts/blob/master/docs/visualise.png?raw=true)
+
+### Search results (fake data0
+![Visualise Search Results](https://github.com/smbc-digital/signposts/blob/master/docs/Search-results.png?raw=true)
+
+
 # Common problems
 
 Sometimes elastic search stops. You will be unauthenticad. Go to the shell and type  `docker run infra_elasticsearch`
