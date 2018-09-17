@@ -10,13 +10,12 @@ This is essentially a HTTP/Rest interface to the Lucene indexing engine. The dat
 
 The fields that a searchable are:
 
-
-*Name
-*Address
-*Postcode
-*Date of Birth
-*Event Source
-*Event type
+* Name
+* Address
+* Postcode
+* Date of Birth
+* Event Source
+* Event type
 *All above fields
 
 ## Visualise Back End.
