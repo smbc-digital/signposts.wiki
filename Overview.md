@@ -1,5 +1,9 @@
 Signpost is a system for keeping track of children and vulnerable adults. Councils store large amounts of data on these people however it is stored on different systems.  The point of Signposts is to get this data on a single system and make it searchable.
 
+### Schematic
+
+![Signposts Schematic ](https://github.com/smbc-digital/signposts/blob/master/docs/Visualise-Schemtic.png?raw=true)
+
 ## Ingest
 
 Ingest loads the data into [ElasticSearch](https://www.elasticsearch.com). There are '.csv' files which are extracts from the relevant applications. These a parsed into json and posted to an instance of elastic search.  
