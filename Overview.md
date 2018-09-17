@@ -1,5 +1,3 @@
-# OverView
-
 Signpost is a system for keeping track of children and vulnerable adults. Councils store large amounts of data on these people however it is stored on different systems.  The point of Signposts is to get this data on a single system and make it searchable.
 
 ## Ingest
@@ -12,13 +10,14 @@ This is essentially a HTTP/Rest interface to the Lucene indexing engine. The dat
 
 The fields that a searchable are:
 
--Name
--Address
--Postcode
--Date of Birth
--Event Source
--Event type
--All above fields
+
+*Name
+*Address
+*Postcode
+*Date of Birth
+*Event Source
+*Event type
+*All above fields
 
 ## Visualise Back End.
 
