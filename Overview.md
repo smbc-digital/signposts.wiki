@@ -16,7 +16,7 @@ The fields that a searchable are:
 * Date of Birth
 * Event Source
 * Event type
-*All above fields
+* All above fields
 
 ## Visualise Back End.
 
