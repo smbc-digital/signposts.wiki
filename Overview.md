@@ -1,4 +1,4 @@
-Signpost is a system for keeping track of children and vulnerable adults. Councils store large amounts of data on these people however it is stored on different systems.  The point of Signposts is to get this data on a single system and make it searchable.
+Signpost is a system for keeping track of children and vulnerable adults. Councils store large amounts of data on these people however it is stored on different systems.  The point of Signposts is to get this data on a single system and make it searchable. Interactions with councill and other bodies are called events. The details of these events are stored and indexed by Elastic search. These can search and categoriesd by Name , DOB and Address. These results are displayed in a graphical format.
 
 ### Schematic
 
