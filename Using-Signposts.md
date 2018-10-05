@@ -20,7 +20,25 @@ This displays the 4 most recent updates to the indexes.
 
 ![Search dropdown](https://github.com/smbc-digital/signposts/blob/master/docs/img/Search-dropdown.png?raw=true)
 
-Select a search from the drop down and enter the value if you wish to search more fields click on th '+' sign and add the fields. 
+Select a search from the drop down and enter the value if you wish to search more fields click on th '+' sign and add the fields. The fields are
+
+* Name  : the persons name. This is fuzzy so "Sch*" will search all names begining with "Sch"
+
+* Address :person's adress
+
+* Postcode :postcode
+
+* DOB : DOB in dd/mm/yyyy format
+
+* Age up to :age upt to
+
+* Age Over age over
+
+* All: search all field
+
+* Event Souce: The data source e.g. GMP, Education, Adult Social Care
+
+* Event Type : the event type e.g. ASB, 6 week arrears, child in need 
 
 ### Results
 
