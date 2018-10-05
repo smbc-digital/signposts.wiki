@@ -6,15 +6,31 @@ After the page loads the following  will appear
 
 ### Search History
 
+![Search History](https://github.com/smbc-digital/signposts/blob/master/docs/img/search-history.png?raw=true)
+
 This displays your last ten unique searches. So ,for example, repeatedly search for _"John Smith"_  and this will appear only once.
 
 ### Recent Updates
+
+![Recent Updates](https://github.com/smbc-digital/signposts/blob/master/docs/img/recent-updates.png?raw=true)
 
 This displays the 4 most recent updates to the indexes. 
 
 ## Searching
 
+![Search dropdown](https://github.com/smbc-digital/signposts/blob/master/docs/img/Search-dropdown.png?raw=true)
+
 Select a search from the drop down and enter the value if you wish to search more fields click on th '+' sign and add the fields. 
 
-The results will appears shown withe event timeline in a grqaphh. The matching people appea on the left colmn. Clicking on these will show the contact data in a matching color. Which also matches contact data in the graph. Clicking on the graph data will show the event data. In a darck green table
+### Results
+
+![Results](https://github.com/smbc-digital/signposts/blob/master/docs/img/results.png?raw=true)
+
+The results will appears shown withe event timeline in a graph. The matching people appear on the left column. Clicking on these will show the contact data in a matching color. So in this example Anika  Smith is a orange colour and has three events on the Domestic timeline. The contact data is also highlited in orange. You can selected up to 10 indivduals which have their own individual color. 
+
+If there are no results the screen will appear like it did a the beiging showing your search history and recently updated index
+
+![Event View](https://github.com/smbc-digital/signposts/blob/master/docs/img/search-bar.png?raw=true)
+
+Clicking on am event point the graph will show the data. In a dark green table at the top of the data. The selected individual is higlighted with a red bar in the left hand sise column
 
