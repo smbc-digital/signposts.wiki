@@ -1,8 +1,10 @@
 ## Performing a search
 
-_(note: the identities of people are made up randomly and fictitous any similarity to people alive or dead is coincendental)_
+_(note: The identities of people in the results are made up randomly and fictitious. Any similarities to people alive or dead are coincendental)_
 
-After the page loads the following  will appear 
+After the page loads after you login the following  will appear 
+
+***
 
 ### Search History
 
@@ -10,11 +12,16 @@ After the page loads the following  will appear
 
 This displays your last ten unique searches. So ,for example, repeatedly search for _"John Smith"_  and this will appear only once.
 
+***
+
 ### Recent Updates
 
 ![Recent Updates](https://github.com/smbc-digital/signposts/blob/master/docs/img/recent-updates.png?raw=true)
 
 This displays the 4 most recent updates to the indexes. 
+
+***
+
 
 ## Searching
 
@@ -42,6 +49,10 @@ Select a search from the drop down and enter the value if you wish to search mor
 
 ![Search Bar](https://github.com/smbc-digital/signposts/blob/master/docs/img/search-bar.png?raw=true)
 
+
+***
+
+
 ### Results
 
 ![Results](https://github.com/smbc-digital/signposts/blob/master/docs/img/results.png?raw=true)
@@ -53,4 +64,3 @@ If there are no results the screen will appear like it did a the begining showin
 ![Event View](https://github.com/smbc-digital/signposts/blob/master/docs/img/event-view.png?raw=true)
 
 Clicking on am event point the graph will show the data. In a dark green table at the top of the data. The selected individual is higlighted with a red bar in the left hand sise column
-
