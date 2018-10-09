@@ -52,8 +52,7 @@ Select a search from the drop down and enter the value if you wish to search mor
 
 ***
 
-
-### Results
+## Results
 
 ![Results](https://github.com/smbc-digital/signposts/blob/master/docs/img/results.png?raw=true)
 
@@ -64,3 +63,9 @@ If there are no results the screen will appear like it did a the begining showin
 ![Event View](https://github.com/smbc-digital/signposts/blob/master/docs/img/event-view.png?raw=true)
 
 Clicking on am event point the graph will show the data. In a dark green table at the top of the data. The selected individual is higlighted with a red bar in the left hand sise column
+
+### Pinning a result
+
+![Pinning a Result](https://github.com/smbc-digital/signposts/blob/master/docs/img/pinned-result.png?raw=true)
+
+It is possible to pin a result so that it will show in subsequent searches. Click on the padlock icon and it will turn bright green and it will appear in subsequent searches. Clicking the padlock icon will turn it dark green and it will be unpinned.
