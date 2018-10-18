@@ -2,7 +2,7 @@ The front end is written in Reagent which is ReactJs in ClojureScript
 
 ```clojure
 
-(reagent-example []
+(defn reagent-example []
     [:div.example {:id "example"}
       [:h1 "This renders as h1"]
       [:p "This is a paragraph"]])
