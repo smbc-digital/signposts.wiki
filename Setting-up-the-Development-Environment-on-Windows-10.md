@@ -26,7 +26,8 @@ In environment variables set http_proxy to  `http://172.16.0.126:8080` and https
 
 1. Make sure you have recent version of Java SDK installed. This requires Java 1.8
 2. Go to [leiningen-win-installer](https://djpowell.github.io/leiningen-win-installer/) and download. Follow the instructions.
-3. This doesn't work so you have to download the .zip file through the web browser.
+3. This doesn't work so you have to download the .zip file through the web browser. the url is
+   ``` https://github.com/technomancy/leiningen/releases/download/2.7.1/leiningen-2.7.1-standalone.zip```
 4. Copy the file to `your-user-folder\.lein\self-installs` and rename it from being a .zip to a jar. 
 5. Run `lein repl` and Clojure will install.
 ----
