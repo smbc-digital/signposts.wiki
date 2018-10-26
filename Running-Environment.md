@@ -26,7 +26,7 @@ You will see the welcome screen below
 ### Welcome Page 
 ![Visualise Welcome Screen](https://github.com/smbc-digital/signposts/blob/master/docs/visualise.png?raw=true)
 
-### Search results (fake data0
+### Search results (fake data)
 ![Visualise Search Results](https://github.com/smbc-digital/signposts/blob/master/docs/Search-results.png?raw=true)
 
 
