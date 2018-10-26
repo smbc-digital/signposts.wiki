@@ -1,4 +1,4 @@
-The front end is written in Reagent which is ReactJs in ClojureScript
+The front end is written in Reagent which is ReactJs in ClojureScript whre components are ClojureScript Functions
 
 ```clojure
 
