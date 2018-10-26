@@ -1,8 +1,8 @@
 ## Performing a search
 
-_(note: The identities of people in the results are made up randomly and fictitious. Any similarities to people alive or dead are coincendental)_
+_(note: The identities of people in the results are made up randomly and fictitious. Any similarities to people alive or dead are coincindental)_
 
-After the page loads after you login the following  will appear 
+After the page loads after you login the following will appear 
 
 ***
 
@@ -10,7 +10,7 @@ After the page loads after you login the following  will appear
 
 ![Search History](https://github.com/smbc-digital/signposts/blob/master/docs/img/search-history.png?raw=true)
 
-This displays your last ten unique searches. So ,for example, repeatedly search for _"John Smith"_  and this will appear only once.
+This displays your last ten unique searches. So, for example, repeatedly search for _"John Smith"_  and this will appear only once.
 
 ***
 
@@ -18,7 +18,7 @@ This displays your last ten unique searches. So ,for example, repeatedly search 
 
 ![Recent Updates](https://github.com/smbc-digital/signposts/blob/master/docs/img/recent-updates.png?raw=true)
 
-This displays the 4 most recent updates to the indexes. 
+This displays the four most recent updates to the indexes. 
 
 ***
 
