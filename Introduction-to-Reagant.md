@@ -17,7 +17,16 @@ This renders as
 </div>
 ```
 
+Html elements are represented as vectors e.g a paragaph 
 
-##forms
+```html
+<p class="greeting" id="hello-world" title="Hello world">Hello World</p>** is reperesent as 
+```
 
-A form is create by
+being represented as:
+
+```clojure
+[:p.greeting {:id "hello-world" :title "Hello world"} "Hello World"]
+```
+.
+The p tag is a label the enclosed text is a string the class is represent as in css. Other attributes are in a dictionary with the attributes being a label and the values being a string
