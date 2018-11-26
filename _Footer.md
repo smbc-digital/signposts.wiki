@@ -1,1 +1,1 @@
-Copywrite Stockport MBC 2017-2018 
+Copywrite Stockport MBC 2017-2018 (GSFDL)
