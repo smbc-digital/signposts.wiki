@@ -35,9 +35,9 @@ We use  WinSw (windows service wapper) as a wrapper for the jar files. See the B
 	<keepFiles>50</keepFiles>
   </log>
 </service>
+```
 
 ```xml
-
 <service>
   <id>signposts-ingester</id>
   <name>Signposts Ingester</name>
