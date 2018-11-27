@@ -64,3 +64,10 @@ winsw.exe install <OPTIONS>
 Use -p username:password to register visualise and ingester as a service
 
 You should now see the applications as a service.
+
+
+### Running visualise from IIS
+
+Open IIS Manager
+
+Create a new site called Visualise
