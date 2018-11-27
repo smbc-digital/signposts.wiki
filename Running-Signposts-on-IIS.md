@@ -9,10 +9,46 @@ In the projects' home folder
 type:
 
 ```sh
- lein uberjar figwheel
+lein uberjar figwheel
 ```
 and
 
 ```
 lein uberjar visualise
+```
+
+### Running Signposts and Ingester as a service
+We use  WinSw (windows service wapper) as a wrapper for the jar files. See the Below link for details.
+
+(https://github.com/kohsuke/winsw/blob/master/doc/installation.md)
+
+```xml
+<service>
+  <id>signposts-ingester</id>
+  <name>Signposts Ingester</name>
+  <description>This service runs the Signposts data ingester.</description>
+  <workingdirectory>%BASE%\</workingdirectory>
+  <executable>jdk1.8.0_121\bin\java.exe</executable>
+  <arguments>-jar ingest-0.1.0-SNAPSHOT-standalone.jar</arguments>
+  <log mode="roll-by-size">
+	<sizeThreshold>10240</sizeThreshold>
+	<keepFiles>50</keepFiles>
+  </log>
+</service>
+
+```xml
+
+<service>
+  <id>signposts-ingester</id>
+  <name>Signposts Ingester</name>
+  <description>This service runs the Signposts data ingester.</description>
+  <workingdirectory>%BASE%\</workingdirectory>
+  <executable>jdk1.8.0_121\bin\java.exe</executable>
+  <arguments>-jar ingest-0.1.0-SNAPSHOT-standalone.jar</arguments>
+  <log mode="roll-by-size">
+	<sizeThreshold>10240</sizeThreshold>
+	<keepFiles>50</keepFiles>
+  </log>
+</service>
+
 ```
