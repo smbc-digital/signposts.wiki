@@ -22,6 +22,8 @@ We use  WinSw (windows service wapper) as a wrapper for the jar files. See the B
 
 (https://github.com/kohsuke/winsw/blob/master/doc/installation.md)
 
+The config files in the application directories **winsw.xml** are
+
 ```xml
 <service>
   <id>signposts-ingester</id>
@@ -37,18 +39,28 @@ We use  WinSw (windows service wapper) as a wrapper for the jar files. See the B
 </service>
 ```
 
+and
+
 ```xml
 <service>
-  <id>signposts-ingester</id>
-  <name>Signposts Ingester</name>
-  <description>This service runs the Signposts data ingester.</description>
+  <id>signposts-visualise</id>
+  <name>Signposts Visualiser</name>
+  <description>This service runs the Signposts visualiser app.</description>
   <workingdirectory>%BASE%\</workingdirectory>
-  <executable>jdk1.8.0_121\bin\java.exe</executable>
-  <arguments>-jar ingest-0.1.0-SNAPSHOT-standalone.jar</arguments>
+  <executable>%JAVA_HOME%\bin\java.exe</executable>
+  <arguments>-cp * gov.stockport.sonar.visualise.server</arguments>
   <log mode="roll-by-size">
 	<sizeThreshold>10240</sizeThreshold>
 	<keepFiles>50</keepFiles>
   </log>
 </service>
-
 ```
+for ingester and visualise respectively
+
+run
+```
+winsw.exe install <OPTIONS>
+```
+Use -p username:password to register visualise and ingester as a service
+
+You should now see the applications as a service.
