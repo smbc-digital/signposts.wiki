@@ -71,3 +71,5 @@ You should now see the applications as a service.
 Open IIS Manager
 
 Create a new site called Visualise
+
+Point the root to Signposts\wwwroot directory withe an empty web.config file
