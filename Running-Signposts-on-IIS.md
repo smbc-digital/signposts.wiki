@@ -16,11 +16,14 @@ and
 ```
 lein uberjar visualise
 ```
+Move them to a relevant directory e.g. c:\signposts\visualise and c:\signposts\ingest on the server.
 
 ### Running Signposts and Ingester as a service
 We use  WinSw (windows service wapper) as a wrapper for the jar files. See the Below link for details.
 
 (https://github.com/kohsuke/winsw/blob/master/doc/installation.md)
+
+download the winsw.exe and copy it to the c:\signposts\visualise and c:\signposts\ingest directories.
 
 The config files in the application directories **winsw.xml** are
 
@@ -72,4 +75,4 @@ Open IIS Manager
 
 Create a new site called Visualise
 
-Point the root to Signposts\wwwroot directory withe an empty web.config file
+Point the root to c:\Signposts\visualise\wwwroot directory withe an empty web.config file
