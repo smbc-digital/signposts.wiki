@@ -1,1 +1,1 @@
-Copy-write Stockport MBC 2017-2019 (GSFDL)
+&copy; Stockport MBC 2017-2019 (GSFDL)
